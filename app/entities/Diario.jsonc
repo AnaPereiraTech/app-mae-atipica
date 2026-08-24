@@ -1,0 +1,33 @@
+{
+  "name": "Diario",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "string",
+      "format": "date",
+      "title": "Data",
+    },
+    "texto": {
+      "type": "string",
+      "title": "Texto",
+    },
+    "humor": {
+      "type": "string",
+      "title": "Humor",
+      "enum": [
+        "\ud83d\ude04 Feliz",
+        "\ud83d\ude42 Bem",
+        "\ud83d\ude10 Neutro",
+        "\ud83d\ude14 Triste",
+        "\ud83d\ude22 Muito triste",
+      ],
+      "default": "\ud83d\ude10 Neutro",
+    },
+    "foto": {
+      "type": "string",
+      "title": "Foto (URL)",
+      "format": "uri",
+    },
+  },
+  "required": ["data", "texto"],
+}

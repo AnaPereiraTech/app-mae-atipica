@@ -1,0 +1,16 @@
+{
+  "name": "Diversao",
+  "type": "object",
+  "properties": {
+    "titulo": {
+      "type": "string",
+      "title": "T\u00edtulo",
+    },
+    "concluida": {
+      "type": "boolean",
+      "title": "Conclu\u00edda",
+      "default": false,
+    },
+  },
+  "required": ["titulo"],
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Atividade",
+  "type": "object",
+  "properties": {
+    "titulo": {
+      "type": "string",
+      "title": "T\u00edtulo",
+    },
+    "categoria": {
+      "type": "string",
+      "title": "Categoria",
+      "enum": [
+        "Brincadeiras",
+        "Sensorial",
+        "Artes",
+        "Receitas",
+        "Passeios",
+        "Jogos",
+        "Experi\u00eancias",
+      ],
+      "default": "Brincadeiras",
+    },
+    "faixa_etaria": {
+      "type": "string",
+      "title": "Faixa et\u00e1ria",
+    },
+    "tempo": {
+      "type": "string",
+      "title": "Tempo",
+    },
+    "materiais": {
+      "type": "string",
+      "title": "Materiais",
+    },
+    "objetivo": {
+      "type": "string",
+      "title": "Objetivo",
+    },
+    "passo_passo": {
+      "type": "string",
+      "title": "Passo a passo",
+    },
+  },
+  "required": ["titulo"],
+}

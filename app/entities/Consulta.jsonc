@@ -1,0 +1,44 @@
+{
+  "name": "Consulta",
+  "type": "object",
+  "properties": {
+    "filho_id": {
+      "type": "string",
+      "title": "Filho (id)",
+    },
+    "filho_nome": {
+      "type": "string",
+      "title": "Filho",
+    },
+    "especialidade": {
+      "type": "string",
+      "title": "Especialidade",
+    },
+    "medico": {
+      "type": "string",
+      "title": "M\u00e9dico",
+    },
+    "local": {
+      "type": "string",
+      "title": "Local",
+    },
+    "telefone": {
+      "type": "string",
+      "title": "Telefone",
+    },
+    "data": {
+      "type": "string",
+      "format": "date",
+      "title": "Data",
+    },
+    "hora": {
+      "type": "string",
+      "title": "Hora",
+    },
+    "anotacoes": {
+      "type": "string",
+      "title": "Anota\u00e7\u00f5es",
+    },
+  },
+  "required": ["especialidade", "filho_id"],
+}

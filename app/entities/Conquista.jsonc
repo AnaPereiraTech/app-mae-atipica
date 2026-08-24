@@ -1,0 +1,30 @@
+{
+  "name": "Conquista",
+  "type": "object",
+  "properties": {
+    "nome": {
+      "type": "string",
+      "title": "Nome",
+    },
+    "descricao": {
+      "type": "string",
+      "title": "Descri\u00e7\u00e3o",
+    },
+    "progresso": {
+      "type": "number",
+      "title": "Progresso atual",
+      "default": 0,
+    },
+    "total": {
+      "type": "number",
+      "title": "Total objetivo",
+      "default": 1,
+    },
+    "conquistada": {
+      "type": "boolean",
+      "title": "Conquistada",
+      "default": false,
+    },
+  },
+  "required": ["nome"],
+}

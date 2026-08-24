@@ -1,0 +1,29 @@
+{
+  "name": "Compromisso",
+  "type": "object",
+  "properties": {
+    "titulo": {
+      "type": "string",
+      "title": "T\u00edtulo",
+    },
+    "descricao": {
+      "type": "string",
+      "title": "Descri\u00e7\u00e3o",
+    },
+    "data": {
+      "type": "string",
+      "format": "date",
+      "title": "Data",
+    },
+    "horario": {
+      "type": "string",
+      "title": "Hor\u00e1rio",
+    },
+    "alerta_enviado": {
+      "type": "boolean",
+      "title": "Alerta enviado",
+      "default": false,
+    },
+  },
+  "required": ["titulo", "data"],
+}
